@@ -1,0 +1,297 @@
+[h4__1]
+class = "rasp_day_mobile"
+text = "Понедельник"
+
+[div__1]
+class = "rasp_tabl_day"
+
+	[div__1.table]
+	id = "3day"
+	class = "rasp_tabl"
+	border = "0"
+	cellpadding = "0"
+	cellspacing = "0"
+
+		[div__1.table.tbody]
+		[div__1.table.tbody.tr__1]
+		[div__1.table.tbody.tr__1.th]
+				class = "day"
+					[div__1.table.tbody.tr__1.th.span]
+					text = "Пн"
+
+				[div__1.table.tbody.tr__1.td__1]
+				class = "time"
+					[div__1.table.tbody.tr__1.td__1.span]
+					div = {text = "11:30-13:00"}
+					text = " 2, 4, 6, 8, 10, 12, 14, 16 "
+
+				[div__1.table.tbody.tr__1.td__2]
+				[div__1.table.tbody.tr__1.td__2.span]
+					text = "ИНФОРМ КСиТ 2"
+
+				[div__1.table.tbody.tr__1.td__3]
+				class = "room"
+					[div__1.table.tbody.tr__1.td__3.dl.dd]
+					text = "1216/0 (усл) ауд."
+					[div__1.table.tbody.tr__1.td__3.dl.dt]
+						[div__1.table.tbody.tr__1.td__3.dl.dt.i]
+						class = "fa fa-map-marker"
+						[div__1.table.tbody.tr__1.td__3.dl.dt.span]
+						text = "ул.Ломоносова, д.9, лит. М"
+
+				[div__1.table.tbody.tr__1.td__4]
+				class = "lesson"
+					[div__1.table.tbody.tr__1.td__4.dl.dd]
+					text = "Информатика (Лек) : Актовый зал"
+
+				[div__1.table.tbody.tr__1.td__5]
+				class = "lesson-format"
+				text = "Очно - дистанционный"
+
+			[div__1.table.tbody.tr__2]
+			[div__1.table.tbody.tr__2.th]
+				class = "day"
+
+				[div__1.table.tbody.tr__2.td__1]
+				class = "time"
+					[div__1.table.tbody.tr__2.td__1.span]
+					div = {text = "11:30-13:00"}
+					text = " 2, 4, 6, 8, 10, 12, 14, 16 "
+
+				[div__1.table.tbody.tr__2.td__2]
+				[div__1.table.tbody.tr__2.td__2.span]
+					text = "ИНФОРМ СиППО 1"
+
+				[div__1.table.tbody.tr__2.td]
+				class = "room"
+					[div__1.table.tbody.tr__2.td__3.dl.dd]
+					text = "1216/0 (усл) ауд."
+					[div__1.table.tbody.tr__2.td__3.dl.dt]
+						[div__1.table.tbody.tr__2.td__3.dl.dt.i]
+						class = "fa fa-map-marker"
+						[div__1.table.tbody.tr__2.td__3.dl.dt.span]
+						text = "ул.Ломоносова, д.9, лит. М"
+
+				[div__1.table.tbody.tr__2.td__4]
+				class = "lesson"
+					[div__1.table.tbody.tr__2.td__4.dl.dd]
+					text = "Информатика (Лек) : Актовый зал"
+
+				[div__1.table.tbody.tr__2.td__5]
+				class = "lesson-format"
+				text = "Очно - дистанционный"
+
+[h4__2]
+class = "rasp_day_mobile"
+text = "Суббота"
+
+[div__2]
+class = "rasp_tabl_day"
+
+	[div__2.table]
+	id = "6day"
+	class = "rasp_tabl"
+	border = "0"
+	cellpadding = "0"
+	cellspacing = "0"
+
+		[div__2.table.tbody]
+		[div__2.table.tbody.tr__1]
+		[div__2.table.tbody.tr__1.th]
+				class = "day"
+					[div__2.table.tbody.tr__1.th.span]
+					text = "Сб"
+
+				[div__2.table.tbody.tr__1.td__1]
+				class = "time"
+					[div__2.table.tbody.tr__1.td__1.span]
+					div = {text = "8:10-9:40"}
+					text = " 6, 7, 10, 11, 12, 13, 14, 15 "
+
+				[div__2.table.tbody.tr__1.td__2]
+				[div__2.table.tbody.tr__1.td__2.span]
+					text = "PRLCOMP 1"
+
+				[div__2.table.tbody.tr__1.td__3]
+				class = "room"
+					[div__2.table.tbody.tr__1.td__3.dl.dd]
+					text = "1333 ауд."
+					[div__2.table.tbody.tr__1.td__3.dl.dt]
+						[div__2.table.tbody.tr__1.td__3.dl.dt.i]
+						class = "fa fa-map-marker"
+						[div__2.table.tbody.tr__1.td__3.dl.dt.span]
+						text = "Кронверкский пр., д.49, лит.А"
+
+				[div__2.table.tbody.tr__1.td__4]
+				class = "lesson"
+					[div__2.table.tbody.tr__1.td__4.dl.dd]
+					text = " Parallel Computing / Параллельные вычисления (Лек) "
+
+				[div__2.table.tbody.tr__1.td__5]
+				class = "lesson-format"
+				text = "Очно - дистанционный"
+
+			[div__2.table.tbody.tr__2]
+			[div__2.table.tbody.tr__2.th]
+				class = "day"
+
+				[div__2.table.tbody.tr__2.td__1]
+				class = "time"
+					[div__2.table.tbody.tr__2.td__1.span]
+					div = {text = "9:50-11:20"}
+					text = " 6, 7, 10, 11, 12, 13, 14, 15 "
+
+				[div__2.table.tbody.tr__2.td__2]
+				[div__2.table.tbody.tr__2.td__2.span]
+					text = "PRLCOMP 1.1"
+
+				[div__2.table.tbody.tr__2.td__3]
+				class = "room"
+					[div__2.table.tbody.tr__2.td__3.dl.dd]
+					text = "1333 ауд."
+					[div__2.table.tbody.tr__2.td__3.dl.dt]
+						[div__2.table.tbody.tr__2.td__3.dl.dt.i]
+						class = "fa fa-map-marker"
+						[div__2.table.tbody.tr__2.td__3.dl.dt.span]
+						text = "Кронверкский пр., д.49, лит.А"
+
+				[div__2.table.tbody.tr__2.td__4]
+				class = "lesson"
+					[div__2.table.tbody.tr__2.td__4.dl.dd]
+					text = " Parallel Computing / Параллельные вычисления (Лаб) "
+
+				[div__2.table.tbody.tr__2.td__5]
+				class = "lesson-format"
+				text = "Очно - дистанционный"
+
+			[div__2.table.tbody.tr__3]
+			[div__2.table.tbody.tr__3.th]
+				class = "day"
+
+				[div__2.table.tbody.tr__3.td__1]
+				class = "time"
+					[div__2.table.tbody.tr__3.td__1.span]
+					div = {text = "11:30-13:00"}
+					text = " 2, 4, 6, 8, 10, 12, 14, 16 "
+
+				[div__2.table.tbody.tr__3.td__2]
+				[div__2.table.tbody.tr__3.td__2.span]
+					text = "ИНФОРМ (Р3106) 1.1"
+
+				[div__2.table.tbody.tr__3.td__3]
+				class = "room"
+					[div__2.table.tbody.tr__3.td__3.dl.dd]
+					text = "1333 ауд."
+					[div__2.table.tbody.tr__3.td__3.dl.dt]
+						[div__2.table.tbody.tr__3.td__3.dl.dt.i]
+						class = "fa fa-map-marker"
+						[div__2.table.tbody.tr__3.td__3.dl.dt.span]
+						text = "Кронверкский пр., д.49, лит.А"
+
+				[div__2.table.tbody.tr__3.td__4]
+				class = "lesson"
+					[div__2.table.tbody.tr__3.td__4.dl.dd]
+					text = "Информатика (Лаб)"
+
+				[div__2.table.tbody.tr__3.td__5]
+				class = "lesson-format"
+				text = "Очно - дистанционный"
+
+			[div__2.table.tbody.tr__4]
+			[div__2.table.tbody.tr__4.th]
+				class = "day"
+
+				[div__2.table.tbody.tr__4.td__1]
+				class = "time"
+					[div__2.table.tbody.tr__4.td__1.span]
+					div = {text = "11:30-13:00"}
+					text = " 3, 5, 7, 9, 11, 13, 15, 17 "
+
+				[div__2.table.tbody.tr__4.td__2]
+				[div__2.table.tbody.tr__4.td__2.span]
+					text = "ИНФОРМ (Р3107) 1.2"
+
+				[div__2.table.tbody.tr__4.td__3]
+				class = "room"
+					[div__2.table.tbody.tr__4.td__3.dl.dd]
+					text = "1333 ауд."
+					[div__2.table.tbody.tr__4.td__3.dl.dt]
+						[div__2.table.tbody.tr__4.td__3.dl.dt.i]
+						class = "fa fa-map-marker"
+						[div__2.table.tbody.tr__4.td__3.dl.dt.span]
+						text = "Кронверкский пр., д.49, лит.А"
+
+				[div__2.table.tbody.tr__4.td__4]
+				class = "lesson"
+					[div__2.table.tbody.tr__4.td__4.dl.dd]
+					text = "Информатика (Лаб)"
+
+				[div__2.table.tbody.tr__4.td__5]
+				class = "lesson-format"
+				text = "Очно - дистанционный"
+
+			[div__2.table.tbody.tr__5]
+			[div__2.table.tbody.tr__5.th]
+				class = "day"
+
+				[div__2.table.tbody.tr__5.td__1]
+				class = "time"
+					[div__2.table.tbody.tr__5.td__1.span]
+					div = {text = "13:30-15:00"}
+					text = " 2, 4, 6, 8, 10, 12, 14, 16 "
+
+				[div__2.table.tbody.tr__5.td__2]
+				[div__2.table.tbody.tr__5.td__2.span]
+					text = "ИНФОРМ (Р3106) 1.1"
+
+				[div__2.table.tbody.tr__5.td__3]
+				class = "room"
+					[div__2.table.tbody.tr__5.td__3.dl.dd]
+					text = "1333 ауд."
+					[div__2.table.tbody.tr__5.td__3.dl.dt]
+						[div__2.table.tbody.tr__5.td__3.dl.dt.i]
+						class = "fa fa-map-marker"
+						[div__2.table.tbody.tr__5.td__3.dl.dt.span]
+						text = "Кронверкский пр., д.49, лит.А"
+
+				[div__2.table.tbody.tr__5.td__4]
+				class = "lesson"
+					[div__2.table.tbody.tr__5.td__4.dl.dd]
+					text = "Информатика (Лаб)"
+
+				[div__2.table.tbody.tr__5.td__5]
+				class = "lesson-format"
+				text = "Очно - дистанционный"
+
+			[div__2.table.tbody.tr__6]
+			[div__2.table.tbody.tr__6.th]
+				class = "day"
+
+				[div__2.table.tbody.tr__6.td__1]
+				class = "time"
+					[div__2.table.tbody.tr__6.td__1.span]
+					div = {text = "13:30-15:00"}
+					text = " 3, 5, 7, 9, 11, 13, 15, 17 "
+
+				[div__2.table.tbody.tr__6.td__2]
+				[div__2.table.tbody.tr__6.td__2.span]
+					text = "ИНФОРМ (Р3107) 1.2"
+
+				[div__2.table.tbody.tr__6.td__3]
+				class = "room"
+					[div__2.table.tbody.tr__6.td__3.dl.dd]
+					text = "1333 ауд."
+					[div__2.table.tbody.tr__6.td__3.dl.dt]
+						[div__2.table.tbody.tr__6.td__3.dl.dt.i]
+						class = "fa fa-map-marker"
+						[div__2.table.tbody.tr__6.td__3.dl.dt.span]
+						text = "Кронверкский пр., д.49, лит.А"
+
+				[div__2.table.tbody.tr__6.td__4]
+				class = "lesson"
+					[div__2.table.tbody.tr__6.td__4.dl.dd]
+					text = "Информатика (Лаб)"
+
+				[div__2.table.tbody.tr__6.td__5]
+				class = "lesson-format"
+				text = "Очно - дистанционный"
